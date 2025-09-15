@@ -1,0 +1,123 @@
+body, h1, h2, ul, li, a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #012626;
+}
+h1{
+    color: #038c7f;
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+p{
+    color: white;
+    font-size: 16px;
+    /* color: #7f8c8d; */
+    margin-bottom: 12px;
+}
+ul{
+    list-style-type: none;
+    margin-left: 20px;
+    margin-bottom: 12px;
+}
+
+ul li{
+    margin-bottom: 5px;
+    color: #7f8c8d;
+}
+a {
+    display: inline-block;
+    color: #3498db;
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid #3498db ;
+    transition:  all 0.3s ease;
+}
+a:hover{
+    background-color: #3498db;
+    color: white;
+}
+.home-cta-button{
+    font-size: 16px;
+    border: none;
+    padding: 8px 12px;
+    color: orange;
+    background-color: #038c7f;
+    transition: all 0.3s ease ;
+}
+.home-cta-button:hover{
+    background-color: orange;
+    color: #038c7f;
+}
+.mission{
+    padding: 10px;
+    margin: 20px;
+    color: orange;
+    border: #7f8c8d 2px solid;
+    background-color: #fde3a7;
+    border-color: #f39c12;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0,1);
+}
+.mission p{
+    color: #038c7f;
+}
+.shop-item{
+    display: inline-block;
+    background-color: #3498db;
+    padding: 10px;
+    margin: 20px;
+    border: #f39c12 solid 2px ;
+}
+.shop-item button{
+    font-size: 16px;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    background-color: green;
+    border-radius: 5px;
+    transition: all 0.3s ease ;
+}
+.shop-item button:hover{
+    background-color:white ;
+    color: green;
+}
+.athletes{
+    display: inline-block;
+    background-color: #3498db;
+    padding: 10px;
+    margin: 20px;
+    border: #f39c12 solid 2px ;
+}
+.athletes h3{
+    color: #012626;
+    font-size: 2em;
+}
+.athletes p{
+    color: #012626;
+    font-size: 16px;
+}
+.form{
+    background-color: #74aea8;
+    border: #f39c12 2px solid;
+    padding: 10px;
+    
+}
+.form h1{
+    color: #012626;
+}
+label{
+    color: white;
+}
+input{
+    outline: none;
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+}
+textarea{
+    outline: none;
+    padding: 5px;
+}
+
